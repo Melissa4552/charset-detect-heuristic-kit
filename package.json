@@ -1,0 +1,17 @@
+{
+  "name": "charset-detect-heuristic-kit",
+  "version": "0.1.0",
+  "description": "Finds the encoding of text files by BOM, charset hints, and statistics.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
